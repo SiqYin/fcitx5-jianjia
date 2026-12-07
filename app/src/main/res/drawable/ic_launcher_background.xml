@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- 鸢尾花渐变底：左上黑 -> 右下蓝（取自 wuyuqiris-icon.svg 的 linearGradient） -->
+<!-- 蒹葭玄绛渐变底：左上玄黑 #000000 -> 右下绛红 #9F363A（按 72dp 可见安全区 18..90 铺展） -->
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:aapt="http://schemas.android.com/aapt"
     android:width="108dp"
@@ -10,9 +10,9 @@
         <aapt:attr name="android:fillColor">
             <gradient
                 android:startColor="#000000"
-                android:endColor="#3a6da2"
-                android:startX="0" android:startY="0"
-                android:endX="108" android:endY="108"
+                android:endColor="#9F363A"
+                android:startX="18" android:startY="18"
+                android:endX="90" android:endY="90"
                 android:type="linear" />
         </aapt:attr>
     </path>
